@@ -192,7 +192,7 @@ glyphslib==6.8.2
     #   fontmake
     #   gftools
     #   glyphsets
-h11==0.14.0
+h11==0.16.0
     # via wsproto
 idna==3.10
     # via
